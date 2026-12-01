@@ -6,6 +6,17 @@
   "description": "Dev log for the BlackBox CKB point-of-sale device.",
   "items": [
     {
+      "id": "https://blackbox.wyltekindustries.com/2026-12-01-fortnightly-12-one-code-to-set-up-a-pin-to-lock-it",
+      "url": "https://blackbox.wyltekindustries.com/2026-12-01-fortnightly-12-one-code-to-set-up-a-pin-to-lock-it",
+      "title": "Fortnightly #12: one code to set up, a PIN to lock it",
+      "content_text": "A merchant can now go from a new phone to a working terminal with one scanned code. The Vault gained a set-up wizard and a pilot questionnaire, the terminal follows the Vault between mainnet and testnet, and a bench finding led to an owner PIN on Settings. A merchant logo for the screen and the receipt is built and waiting for its bench run. The first of six pilot cases is off the printer.",
+      "date_published": "2026-12-01T00:00:00.000Z",
+      "tags": [
+        "wave-2",
+        "firmware"
+      ]
+    },
+    {
       "id": "https://blackbox.wyltekindustries.com/2026-11-12-fortnightly-11-the-terminal-checks-the-chain-itself",
       "url": "https://blackbox.wyltekindustries.com/2026-11-12-fortnightly-11-the-terminal-checks-the-chain-itself",
       "title": "Fortnightly #11: the terminal checks the chain itself",
