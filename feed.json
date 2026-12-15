@@ -6,6 +6,18 @@
   "description": "Dev log for the BlackBox CKB point-of-sale device.",
   "items": [
     {
+      "id": "https://blackbox.wyltekindustries.com/2026-12-15-fortnightly-13-benched-merged-and-the-cases-printed",
+      "url": "https://blackbox.wyltekindustries.com/2026-12-15-fortnightly-13-benched-merged-and-the-cases-printed",
+      "title": "Fortnightly #13: benched, merged, and the cases printed",
+      "content_text": "The owner PIN and merchant logo finished their bench runs and are merged in both repositories. The bench turned up a pairing gap, a silent stall, a flash write that fails once every time, and a logo that would not print, and each has a fix or a workaround. The pilot cases are printed and cleaned up, wiring looms are mid-assembly, and the display boards are still in the post.",
+      "date_published": "2026-12-15T00:00:00.000Z",
+      "tags": [
+        "wave-2",
+        "firmware",
+        "hardware"
+      ]
+    },
+    {
       "id": "https://blackbox.wyltekindustries.com/2026-12-01-fortnightly-12-one-code-to-set-up-a-pin-to-lock-it",
       "url": "https://blackbox.wyltekindustries.com/2026-12-01-fortnightly-12-one-code-to-set-up-a-pin-to-lock-it",
       "title": "Fortnightly #12: one code to set up, a PIN to lock it",
